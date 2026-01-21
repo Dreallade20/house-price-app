@@ -6,6 +6,6 @@ Machine Learning Algorithm Used: Random Forest Regressor
 
 Model persistence method used (e.g., Joblib or Pickle): Joblib
 
-Live URL of the hosted application: https://house-prediction-system-jr6r.onrender.com/
+Live URL of the hosted application: https://house-price-app-h8gp.onrender.com
 
 GitHub repository link: git@github.com:Dreallade20/house-price-app
